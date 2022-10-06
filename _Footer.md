@@ -1,1 +1,1 @@
-Please do not edit this footer! Instead click Edit button in upper left.
+Please do not edit this footer! Instead click Edit button in upper right.
