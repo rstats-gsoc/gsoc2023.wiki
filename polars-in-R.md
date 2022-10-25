@@ -9,14 +9,15 @@ Apache arrow storage. For e.g. larger data pipelines polars brings to R:
  - [A type rich environment](https://pola-rs.github.io/polars/py-polars/html/reference/datatypes.html)
  - The immutable + (copy-on-write) data structures are very true to the spirit of the R functional paradigms.
 
-## Related work (view statement as opinions of the author)
-- data.table package: C instead of Rust, not arrow storage, no optimization, no lazy syntax. Still pretty awesome :)
+## Related work (opinionated, feel free to disagree :)
+- data.table package: C instead of Rust. Not arrow storage. No query optimization. No lazy syntax. Still pretty awesome :)
 - arrow package: arrow storage + dplyr. No optimization, no extensive multithredding. A very popular syntax :)
 - [sparkR](https://spark.apache.org/docs/latest/sparkr.html): polars copied the syntax. Great for Big Data. Cumbersome to setup, especially in a CI/CD machine-learning environment. Not very efficient (computation/resource). Long boot-up times. Only reasonable fast when using large clusters for long periods. 
 
-## Details of your coding project: Bring polars to R now!
+## Details of your coding project: Bring awesome polars to R now!
+Polars has +500 'functions/methods' to implement, and new ones are added every month. Very much need contributions are: To bind features in rust API, write the R function + docs + tests. It is actually not very difficult, but there is a lot of work to be done! There are also R only tasks to improve the R syntax with best rlang practices + write vignettes and tutorials. If you are a rust and C wizz there are still interesting task on performance improvements to be sorted out. Currently minipolars is seemingly on par with pypolars. It would be amazing if e.g. the [altrep](https://homepage.divms.uiowa.edu/~luke/talks/uiowa-2018.pdf) vector could make minipolars integration more performant and seamless than pypolars. Perhaps it is also possible to re-implement R vectors with polars Series. Polars Series arithmetics (vectorized operations) are out-of-the-box ~4 faster on regular laptops and it could potentially go higher with SIMD support.
 
-### 30% features translated so far in :
+### 30% features translated so far in:
 - [sorhawell minipolars R package] (https://https://github.com/sorhawell/minipolars/README.md).
 
 ### early proof of concept including the R altrep vector:
@@ -36,7 +37,7 @@ Apache arrow storage. For e.g. larger data pipelines polars brings to R:
 
 ## Expected impact
 If R should stay relevant as a production language, then polars is a great stepping stone.
-For any problem where computation resources are a limiting factor, polars should be considered.
+For tabular data where computation resources are a limiting factor, polars should be considered.
 
 ## Mentors
 Contributors, please contact mentors below after completing at least one
