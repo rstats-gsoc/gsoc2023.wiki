@@ -4,10 +4,11 @@ Apache arrow storage. For e.g. larger data pipelines polars brings to R:
  - Lazy file scanners (parquet, csv, idf, ....)
  - Lazy interaction with SQL databases
  - Query optimization across mixed data sources
- - Seemless multi-threading.
- - Easy and powerful scalability to hundreds of CPU's without cluster computing or much configuration.
+ - Larger than memory data manipulation
+ - Seemless multi-threading
+ - Easy and powerful scalability to hundreds of CPU's without cluster computing or much configuration
  - [A type rich environment](https://pola-rs.github.io/polars/py-polars/html/reference/datatypes.html)
- - The immutable + (copy-on-write) data structures are very true to the spirit of the R functional paradigms.
+ - The immutable + (copy-on-write) data structures are very true to the spirit of the R functional paradigms
 
 ## Related work (opinionated, feel free to disagree)
 - data.table package: C instead of Rust. Not arrow storage. No query optimization. No lazy syntax. Still pretty awesome.
