@@ -9,15 +9,15 @@ Apache arrow storage. For e.g. larger data pipelines polars brings to R:
  - [A type rich environment](https://pola-rs.github.io/polars/py-polars/html/reference/datatypes.html)
  - The immutable + (copy-on-write) data structures are very true to the spirit of the R functional paradigms.
 
-## Related work (opinionated, feel free to disagree :)
-- data.table package: C instead of Rust. Not arrow storage. No query optimization. No lazy syntax. Still pretty awesome :)
-- arrow package: arrow storage + dplyr. No optimization, no extensive multithredding. A very popular syntax :)
+## Related work (opinionated, feel free to disagree)
+- data.table package: C instead of Rust. Not arrow storage. No query optimization. No lazy syntax. Still pretty awesome.
+- arrow package: arrow storage + dplyr. No optimization, no extensive multithredding. A very popular syntax.
 - [sparkR](https://spark.apache.org/docs/latest/sparkr.html): polars copied the syntax. Great for Big Data. Cumbersome to setup, especially in a CI/CD machine-learning environment. Not very efficient (computation/resource). Long boot-up times. Only reasonable fast when using large clusters for long periods. 
 
 ## Details of your coding project: Bring awesome polars to R now!
-Polars has +500 'functions/methods' to implement, and new ones are added every month. Very much need contributions are: To bind features in rust API, write the R function + docs + tests. It is actually not very difficult, but there is a lot of work to be done! There are also R only tasks to improve the R syntax with best rlang practices + write vignettes and tutorials. If you are a rust and C wizz there are still interesting task on performance improvements to be sorted out. Currently minipolars is seemingly on par with pypolars. It would be amazing if e.g. the [altrep](https://homepage.divms.uiowa.edu/~luke/talks/uiowa-2018.pdf) vector could make minipolars integration more performant and seamless than pypolars. Perhaps it is also possible to re-implement R vectors with polars Series. Polars Series arithmetics (vectorized operations) are out-of-the-box ~4 faster on regular laptops and it could potentially go higher with SIMD support.
+Polars has +500 'functions/methods' to implement, and new ones are added every month. Very much need contributions are: To bind features in rust API, write the R function + docs + tests. It is actually not very difficult, but there is a lot of work to be done! There are also R only tasks to improve the R syntax with best rlang practices + write vignettes and tutorials. If you are a rust and C wizz there are still interesting task on performance improvements to be sorted out. Currently minipolars is on par with py-polars. 
 
-### 30% features translated so far in:
+### +40% features translated (by November 2022) in:
 - [sorhawell minipolars R package] (https://https://github.com/sorhawell/minipolars/README.md).
 
 ### early proof of concept including the R altrep vector:
@@ -62,15 +62,17 @@ you ask, the easier it will be for you to choose between the contributors
 that apply for your project!  Please modify the suggestions below to
 make them specific for your project.
 
-- Easy: something that any useR should be able to do, e.g. download
-  some existing package listed in the Related Work, and run it on some
-  example data.
-- Medium: something a bit more complicated. You can encourage contributors
-  to write a script or some functions that show their R coding
-  abilities.
-- Hard: Can the contributor write a package with Rd files, tests, and
-  vignettes? If your package interfaces with non-R code, can the
-  contributor write in that other language?
+- Easy: Install minipolars directely from precomiled binary, see github [Readme.md](https://github.com/sorhawell/minipolars) .
+Write a lazy query which lazily reads two csv files + join them + filter + column 
+manipulation via expressions. Build the query with at least 15 of the already translated
+expression functions. Use apply and/or map to execute an R user function within a lazy
+polars query.
+
+- Medium: Use rustup to install rust nightly. Clone minipolars. Restore renv environment. Build/compile the
+minipolars package locally. Implement a function `Expr_sum_add2` which should behave like `Expr_sum` but also add
+`2` to the result. The add 2 implementation should be on the rust side. Add documentation and show the function can be used in the package.
+
+- Hard: Make a pull request implementing `scan_ipc`([py-polars example](https://github.com/pola-rs/polars/blob/c7ccc31c5715f0bac67ca18aeb2afab9b58357bb/py-polars/polars/internals/lazyframe/frame.py#L215)) similar to `scan_csv`([minipolars example](https://github.com/sorhawell/minipolars/blob/ade8cf83d3dab3f46ced6bb9ee33bdbc631bd615/src/rust/src/rdataframe/read_csv.rs#L44)
 
 ## Solutions of tests
 
