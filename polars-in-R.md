@@ -73,7 +73,7 @@ polars query.
 minipolars package locally. Implement a function `Expr_sum_add2` which should behave like `Expr_sum` but also add
 `2` to the result. The add 2 implementation should be on the rust side ([see Expr::add and eager/lazy cookbooks in polars rust api docs](https://docs.rs/polars/latest/polars/)). Add documentation and show the function can be used in the package.
 
-- Hard: Make a pull request implementing `scan_ipc`([py-polars example](https://github.com/pola-rs/polars/blob/c7ccc31c5715f0bac67ca18aeb2afab9b58357bb/py-polars/polars/internals/lazyframe/frame.py#L215)) similar to `scan_csv`([minipolars example](https://github.com/sorhawell/minipolars/blob/ade8cf83d3dab3f46ced6bb9ee33bdbc631bd615/src/rust/src/rdataframe/read_csv.rs#L44)
+- Hard: Make a pull request implementing `scan_ipc`([py-polars example](https://github.com/pola-rs/polars/blob/c7ccc31c5715f0bac67ca18aeb2afab9b58357bb/py-polars/polars/internals/lazyframe/frame.py#L215)) similar to `scan_csv`([minipolars example](https://github.com/sorhawell/minipolars/blob/ade8cf83d3dab3f46ced6bb9ee33bdbc631bd615/src/rust/src/rdataframe/read_csv.rs#L44). Far from all types are auto translated by [extendr](https://github.com/extendr/extendr), so you will likely have to write/use some wrapper types.
 
 ## Solutions of tests
 
