@@ -15,8 +15,8 @@ Apache arrow storage. For e.g. larger data pipelines polars brings to R:
 - arrow package: arrow storage + dplyr. No optimization, no extensive multithredding. A very popular syntax.
 - [sparkR](https://spark.apache.org/docs/latest/sparkr.html): polars copied the syntax. Great for Big Data. Cumbersome to setup, especially in a CI/CD machine-learning environment. Not very efficient (computation/resource). Long boot-up times. Only reasonable fast when using large clusters for long periods. 
 
-## Details of your coding project: Bring awesome polars to R now!
-Polars has +500 'functions/methods' to implement, and new ones are added every month. Very much need contributions are: To bind features in rust API, write the R function + docs + tests. It is actually not very difficult, but there is a lot of work to be done! There are also R only tasks to improve the R syntax with best rlang practices + write vignettes and tutorials. If you are a rust and C wizz there are still interesting task on performance improvements to be sorted out. Currently minipolars is on par with py-polars. 
+## Details of project: Bring awesome polars to R now!
+Polars has +500 'functions/methods' to implement, and new ones are added every month. Very much needed contributions are: To bind features in rust API, write the R function + docs + tests. Many tasks are not that difficult, but there is a lot of work to be done! There are also R only tasks to improve the R syntax with best practices + write vignettes and tutorials. If you are a rust and C wizz there are still interesting task on performance improvements to be sorted out.
 
 ### +40% features translated (by November 2022) in:
 - [sorhawell minipolars R package] (https://https://github.com/sorhawell/minipolars/README.md).
