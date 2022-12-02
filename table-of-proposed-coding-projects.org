@@ -11,6 +11,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Time-dependent constraints in gfpop]] |        350 | Need contributor | V Runge, G Romano         | C++              |
 | [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]]       |        350 | Need contributor | Dean Markwick, TD Hocking | ?                |
 | [[polars in R]]                         |        350 | Need contributor | ??                        | Rust             |
+| [[imputeTestbench for multivariate time series]]                         |        350 | Need contributor | ND Bokde                        |              |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
