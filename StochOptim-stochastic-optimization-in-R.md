@@ -1,11 +1,4 @@
-<!DOCTYPE html>
-<html>
-<head>
-<meta charset="utf-8" />
-<title>StochOpt</title>
-</head>
-<body>
-<h1>StochOpt - an R wrapper for stochastic and global optimization tools</h1>
+<h1>StochOptim - stochastic optimization in R</h1>
 
  
 <h2>Background</h2>
