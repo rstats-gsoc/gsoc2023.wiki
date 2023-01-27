@@ -86,9 +86,9 @@ No tool of this type exists at the moment to our knowledge.
 <h2>Mentors</h2>
 
 <ul>
-<li>John C. Nash, <nashjc@uottawa.ca></li> ; Github https://github.com/nashjc/
-<li>Hans Werner Borchers, <hwborchers@gmail.com></li> ; https://github.com/hwborchers
-(Tentative!!!) <li>Paulo Cortez, <pcortez@dsi.uminho.pt></li>
+<li>John C. Nash, <nashjc@uottawa.ca>; Github https://github.com/nashjc/</li> 
+<li>Hans Werner Borchers, <hwborchers@gmail.com> ; https://github.com/hwborchers</li> 
+<li>(Tentative!!!) Paulo Cortez, <pcortez@dsi.uminho.pt></li>
 </ul>
 
 <h2>Tests</h2>
