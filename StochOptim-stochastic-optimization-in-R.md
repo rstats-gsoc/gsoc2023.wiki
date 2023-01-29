@@ -87,8 +87,8 @@ No tool of this type exists at the moment to our knowledge.
 
 <ul>
 <li>John C. Nash (profjcnash@gmail.com); Github https://github.com/nashjc/</li> 
-<li>Hans Werner Borchers; https://github.com/hwborchers</li> 
-<li>(Tentative!!!) Paulo Cortez</li>
+<li>Hans Werner Borchers (hwborchers@gmail.com) ; https://github.com/hwborchers</li> 
+<li>Paulo Cortez (pcortez@dsi.uminho.pt)</li>
 </ul>
 
 <h2>Tests</h2>
