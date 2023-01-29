@@ -86,70 +86,76 @@ No tool of this type exists at the moment to our knowledge.
 <h2>Mentors</h2>
 
 <ul>
-<li>John C. Nash (profjcnash@gmail.com); Github https://github.com/nashjc/</li> 
+<li>John C. Nash (profjcnash@gmail.com); Github https://github.com/nashjc/</li>
+
 <li>Hans Werner Borchers (hwborchers@gmail.com) ; https://github.com/hwborchers</li> 
 <li>Paulo Cortez (pcortez@dsi.uminho.pt)</li>
 </ul>
 
-<h2>Tests (!!! INTERIM: we are in process of updating these)</h2>
+## Tests
 
 Students, please contact mentors after completing at least some of the tests below.
 
-All tests should be answered in an Rmarkdown file (part of the test is to see that
-you can do this). All program code should be in R.
+All tests should be answered in a Rmarkdown file (part of the test is to see that
+you can do this). All program codes should be in R.
 
-<h3>1.Rosenbrock function</h3> 
-<p>Prepare R code for the traditional Rosenbrock function of a vector b = (x, x)</p>
+### Rastrigin Function
 
-<p>Rated: Easy</p>
-
-<h3>2. optim()</h3> <p>Try to minimize this with the base R <b>optim()</b> function. Be sure to document
-what you do.</p>
-
-<p>Rated: Easy</p>
-
-<h3>3.Extended Rosenbrock</h3> <p>Code an n-dimensional extension of the Rosenbrock function (reference the literature
-for your choice).</p>
+The Rastrigin function is a well-known test function with many local
+minima in n dimensions. Find an implementation of this function in R
+(or write your own). Display the function in a 3D plot and make a
+guess of what the global minimum might be.
 
 <p>Rated: Easy</p>
 
-<h3>4.Solve Rosenbrock</h3> <p>Try to minimize this extended Rosenbrock function in 4 and 40 dimensions with at
-least 3 solvers from the <b>optimx</b> package. Note that you should be able to run all of 
-these with one call in R.</p>
+### optim()
 
-<p>Rated: Easy</p>
+Try to find several local minima of the Rastrigin function by
+employing 'optim()', for instance by using different starting points
+or varying other options.
 
-<h3>5. Volcano function</h3> <p>Prepare R code for the <b>volcano</b> function of two parameters b=c(x,y) that is defined as</p>  
-       
-<p>       f(d) = (10 - 0.5*d) + sin(2*d) where d is the square norm distance from x=1, y=5.</p> 
-
-<p>What are the likely issues in minimizing this function over the two dimensions. A [3D] perspective
-plot may help you.</p>
+Apply at least one other local minimizer -- as found in the section
+"General Purpose Continuous Solvers" of the Optimization Task View --
+to the Rastrigin function and compare it with the minima found before.
 
 <p>Rated: Moderate</p>
 
-<h3>6. Rastrigin function</h3> <p>Code the Rastrigin function in two dimensions.</p> 
+### Stochastic Optimization
+
+Try minimizing the Rastrigin function using three other (and
+preferably very different) stochastic optimization tools from CRAN.
+See section "Global and Stochastic Optimization" of the Optimization
+Task View.
+
+What are some important options of the global solver tools that you
+employ? Can you improve the solutions by changing the values of some
+options?
 
 <p>Rated: Moderate</p>
 
-<h3>7. Stochastic optimization of Rastrigin function</h3> <p>Try minimizing the Rastrigin function using three (preferably very different) stochastic
-optimization tools from CRAN.</p>
+### More Test Functions
+
+Find more test functions for global optimization. See for example the
+JSS report "Continuous Global Optimization in R" by Kate Mullen, or
+take a look at the book "Modern Optimization with R" by P. Cortez
+
+<p>Rated: Easy</p>
+
+### Packaging
+
+Formulate your answers as an RMarkdown document. Package the test
+functions you looked at as an R package that can be checked with "R
+CMD check".
 
 <p>Rated: Moderate</p>
-
-<h2>Solutions of tests</h2>
 
 Once we agree on the tests, we can provide solutions in a private file.
 
 <h3>Students, please post a link to your test results here.</h3>
 
 <p>EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
-
 <p>EXAMPLE STUDENT 2 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
-
 <p>EXAMPLE STUDENT 3 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
-
-
 
 <h2>Useful links</h2>
 
