@@ -91,7 +91,7 @@ No tool of this type exists at the moment to our knowledge.
 <li>Paulo Cortez (pcortez@dsi.uminho.pt)</li>
 </ul>
 
-<h2>Tests</h2>
+<h2>Tests (!!! INTERIM: we are in process of updating these)</h2>
 
 Students, please contact mentors after completing at least some of the tests below.
 
