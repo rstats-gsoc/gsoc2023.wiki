@@ -13,6 +13,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[polars in R]]                                  |        350 | Need contributor | Soren H. Welling, TD Hocking | Rust             |
 | [[imputeTestbench for multivariate time series]] |        350 | Need contributor | ND Bokde                     |                  |
 | [[StochOptim stochastic optimization in R]] |        350 | Need contributor | JC Nash, HW Borchers              |                  |
+| [[Building an Adaptive Shiny-Based Digital Twin Platform for Industrial Applications]] |        350 | Need contributor | ND Bokde                     |                  |
 | [[Enhancing the Functionality and Accuracy of the VedicDateTime R Package]] |        350 | Need contributor | ND Bokde                     |                  | 
 
 Project ideas have a 'Status' column which describes the current
