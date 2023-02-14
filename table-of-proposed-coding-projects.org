@@ -15,6 +15,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[StochOptim stochastic optimization in R]] |        350 | Need contributor | JC Nash, HW Borchers              |                  |
 | [[Building an Adaptive Shiny-Based Digital Twin Platform for Industrial Applications]] |        350 | Need contributor | ND Bokde                     |                  |
 | [[Enhancing the Functionality and Accuracy of the VedicDateTime R Package]] |        350 | Need contributor | ND Bokde                     |                  | 
+| [[Interactive graphics with ‘You Draw It’]] |     175 or 350 | Need contributor | EA Robinson, S VanderPlas, H Hofmann  |  JavaScript (D3)            | 
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
