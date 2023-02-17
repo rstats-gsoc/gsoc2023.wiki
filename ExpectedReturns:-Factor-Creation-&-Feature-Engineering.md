@@ -81,7 +81,6 @@ year mentoring at GSoC. justin.shea@gmail.com; jshea@roosevelt.edu
 developed some of the most popular R packages for quantitative finance, and has been a 
 GSOC administrator from 2008-2022.
 - [Erol Biceroglu, Manager - Investment Policy](https://www.linkedin.com/in/erolbiceroglu/)
-- [Peter Carl, Portfolio Manager](https://www.linkedin.com/in/peter-carl-59160/)
 - [Soumya Kalra, Senior Analytics Manager](https://www.linkedin.com/in/soumyakalra/)
 - [Jasen Mackie, Data Science Team Lead](https://www.linkedin.com/in/jasenmackie/)
 
