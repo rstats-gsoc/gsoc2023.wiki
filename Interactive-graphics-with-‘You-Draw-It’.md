@@ -73,4 +73,4 @@ Contributors, please post a link to your test results here.
 
 | Contributor Name |                                    GitHub Repository                           | Test Results     |
 | :---             |                                    :----:                                      |             ---: |
-| Mohit Saini      | **[Repository Link](https://github.com/msaini0r/you-draw-it-shinny-app)**      | **[Link](https://msaini0r.shinyapps.io/you-draw-it-shiny-app/)**|
+| Mohit Saini      | **[Profile Link](https://github.com/msaini0r)** | **[GitHub Repository ](https://github.com/msaini0r/you-draw-it-shinny-app)** <br>   **[Deployed Link](https://msaini0r.shinyapps.io/you-draw-it-shiny-app/)**|
