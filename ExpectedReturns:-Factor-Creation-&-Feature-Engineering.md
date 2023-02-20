@@ -42,6 +42,8 @@ Students engaged in this project will obtain a deeper understanding of:
 
 [Open source cross-sectional asset pricing repository](https://github.com/OpenSourceAP/CrossSection)
 
+[Replication Process in Finance](https://github.com/bkelly-lab/ReplicationCrisis/tree/master/Analysis)
+
 ## Approaches to Dynamic asset weighting examples
 
 Hou, Kewei and Mo, Haitao and Xue, Chen and Zhang, Lu (2016). _Which Factors?_
