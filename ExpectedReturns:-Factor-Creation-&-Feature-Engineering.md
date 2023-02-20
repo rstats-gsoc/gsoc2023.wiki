@@ -38,7 +38,7 @@ Students engaged in this project will obtain a deeper understanding of:
 - 2. This will be a factor analysis framework research can use to input data, and construct any factor they wish.
 
 
-# Repositories useful for porting functions
+# Repositories useful for porting functions to R
 
 [Open source cross-sectional asset pricing repository](https://github.com/OpenSourceAP/CrossSection)
 
