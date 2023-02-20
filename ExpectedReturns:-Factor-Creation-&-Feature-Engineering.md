@@ -81,8 +81,7 @@ _Commodities for the Long Run_
 
 - EVALUATING MENTOR [Justin M. Shea, Executive Director Finance Honors track & Assistant Prof](https://www.linkedin.com/in/justinmshea/)
 author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contributor
-to `PerformanceAnalytics` and `FactorAnalytics` packages. This will be his 4th
-year mentoring at GSoC. justin.shea@gmail.com; jshea@roosevelt.edu
+to `PerformanceAnalytics` and `FactorAnalytics` packages. jshea@roosevelt.edu
 - [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
 developed some of the most popular R packages for quantitative finance, and has been a 
 GSOC administrator from 2008-2022.
