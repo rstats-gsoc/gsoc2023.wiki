@@ -38,6 +38,10 @@ Students engaged in this project will obtain a deeper understanding of:
 - 2. This will be a factor analysis framework research can use to input data, and construct any factor they wish.
 
 
+# Repositories useful for porting functions
+
+[Open source cross-sectional asset pricing repository](https://github.com/OpenSourceAP/CrossSection)
+
 ## Approaches to Dynamic asset weighting examples
 
 Hou, Kewei and Mo, Haitao and Xue, Chen and Zhang, Lu (2016). _Which Factors?_
