@@ -80,9 +80,11 @@ year mentoring at GSoC. justin.shea@gmail.com; jshea@roosevelt.edu
 - [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
 developed some of the most popular R packages for quantitative finance, and has been a 
 GSOC administrator from 2008-2022.
-- [Erol Biceroglu, Manager - Investment Policy](https://www.linkedin.com/in/erolbiceroglu/)
-- [Soumya Kalra, Senior Analytics Manager](https://www.linkedin.com/in/soumyakalra/)
-- [Jasen Mackie, Data Science Team Lead](https://www.linkedin.com/in/jasenmackie/)
+- [Bryan Rodriguez, Quantitative Analyst - FalconX](https://www.linkedin.com/in/bryan506/)
+- [Jasen Mackie, Data Science Team Lead - Questrade Financial Group](https://www.linkedin.com/in/jasenmackie/)
+- [Erol Biceroglu, Manager Investment Policy - RBC Global Asset Management](https://www.linkedin.com/in/erolbiceroglu/)
+- [Soumya Kalra, Data Product Strategy](https://www.linkedin.com/in/soumyakalra/)
+
 
 # Student-developer
 
