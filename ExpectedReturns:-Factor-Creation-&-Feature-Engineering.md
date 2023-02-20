@@ -1,6 +1,6 @@
 # Background
 
-In this project, you shall reproduce work from key papers referenced in
+In this project, you shall reproduce work related to concepts referenced in
 [Expected Returns: _An Investors Guide to Harvesting Market Rewards_](https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727) by 
 [Antti Ilmanen](https://www.aqr.com/About-Us/OurFirm/Antti-Ilmanen).
  
