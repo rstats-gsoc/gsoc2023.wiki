@@ -79,7 +79,7 @@ _Commodities for the Long Run_
 
 # Mentors
 
-- EVALUATING MENTOR [Justin M. Shea, Executive Director & Assistant Teaching Prof.](https://www.linkedin.com/in/justinmshea/)
+- EVALUATING MENTOR [Justin M. Shea, Executive Director Finance Honors track & Assistant Prof](https://www.linkedin.com/in/justinmshea/)
 author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contributor
 to `PerformanceAnalytics` and `FactorAnalytics` packages. This will be his 4th
 year mentoring at GSoC. justin.shea@gmail.com; jshea@roosevelt.edu
