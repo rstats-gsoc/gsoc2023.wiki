@@ -56,7 +56,7 @@ of the tests below.
   author of numerous R packages, and was the PI on the [R consortium
   RcppDeepState
   grant](https://www.r-consortium.org/projects/awarded-projects/2019-group-2#rcppdeepstate,+a+simple+way+to+fuzz+test+compiled+code+in+r+packages).
-- Fabrizio Sandri <fabrizio.sandri@studenti.unitn.it> is an expert in
+- Fabrizio Sandri <sandri.fabr@gmail.com> is an expert in
   GitHub actions, and has previous experience developing
   [RcppDeepState-action](https://github.com/FabrizioSandri/RcppDeepState-action/)
   in R-GSOC'22.
