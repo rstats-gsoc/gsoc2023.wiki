@@ -38,6 +38,9 @@ Then after every push to a github PR, the github action will run the
 plots to inspect for any changes in performance. New code needs to be
 written to create/update a PR comment based on these results.
 
+* Creating example PRs where changes are detected.
+* Writing blog/tutorial to explain how to setup the new GH action on a new repo.
+
 ## Expected impact
 
 This project will make atime much more easy to use, and therefore make
