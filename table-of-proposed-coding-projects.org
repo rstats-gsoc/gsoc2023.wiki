@@ -4,19 +4,20 @@ Contributors, please look for a project that interests you in the table
 below. Before emailing project mentors, please do at least one project
 Test and post a link to your solution on the proposal's wiki page.
 
-| Proposal                                     |      Hours | Status/Results   | Mentors                      | Non-R languages? |
-|----------------------------------------------+------------+------------------+------------------------------+------------------|
-| [[MENTORS-COPY-THIS-TEMPLATE]]                   |            |                  |                              |                  |
-| [[Animated interactive ggplots]]                 | 175 or 350 | Need contributor | TD Hocking, F Khan           | JavaScript       |
-| [[Time-dependent constraints in gfpop]]          |        350 | Need contributor | V Runge, G Romano            | C++              |
-| [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]]                |        350 | Need contributor | Dean Markwick, TD Hocking    | ?                |
-| [[polars in R]]                                  |        350 | Need contributor | Soren H. Welling, TD Hocking | Rust             |
-| [[imputeTestbench for multivariate time series]] |        350 | Need contributor | ND Bokde                     |                  |
-| [[StochOptim stochastic optimization in R]] |        350 | Need contributor | JC Nash, HW Borchers              |                  |
-| [[Building an Adaptive Shiny-Based Digital Twin Platform for Industrial Applications]] |        350 | Need contributor | ND Bokde                     |                  |
-| [[Enhancing the Functionality and Accuracy of the VedicDateTime R Package]] |        350 | Need contributor | ND Bokde                     |                  | 
-| [[Interactive graphics with ‘You Draw It’]] |     175 or 350 | Need contributor | Emily Robinson, Susan VanderPlas, Heike Hofmann  |  JavaScript (D3)            | 
-| [[ExpectedReturns Factor Creation and Feature Engineering]] |     350 | Need contributor | Justin Shea, Brian Peterson, Erol Biceroglu |             | 
+| Proposal                                                                           |      Hours | Status/Results   | Mentors                                         | Non-R languages? |
+|------------------------------------------------------------------------------------+------------+------------------+-------------------------------------------------+------------------|
+| [[MENTORS-COPY-THIS-TEMPLATE]]                                                         |            |                  |                                                 |                  |
+| [[Animated interactive ggplots]]                                                       | 175 or 350 | Need contributor | TD Hocking, F Khan                              | JavaScript       |
+| [[Time-dependent constraints in gfpop]]                                                |        350 | Need contributor | V Runge, G Romano                               | C++              |
+| [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]]                                                      |        350 | Need contributor | Dean Markwick, TD Hocking                       | ?                |
+| [[polars in R]]                                                                        |        350 | Need contributor | Soren H. Welling, TD Hocking                    | Rust             |
+| [[imputeTestbench for multivariate time series]]                                       |        350 | Need contributor | ND Bokde                                        |                  |
+| [[StochOptim stochastic optimization in R]]                                            |        350 | Need contributor | JC Nash, HW Borchers                            |                  |
+| [[Building an Adaptive Shiny-Based Digital Twin Platform for Industrial Applications]] |        350 | Need contributor | ND Bokde                                        |                  |
+| [[Enhancing the Functionality and Accuracy of the VedicDateTime R Package]]            |        350 | Need contributor | ND Bokde                                        |                  |
+| [[Interactive graphics with ‘You Draw It’]]                                            | 175 or 350 | Need contributor | Emily Robinson, Susan VanderPlas, Heike Hofmann | JavaScript (D3)  |
+| [[ExpectedReturns Factor Creation and Feature Engineering]]                            |        350 | Need contributor | Justin Shea, Brian Peterson, Erol Biceroglu     |                  |
+| [[Github action for atime][Github action for atime]]                                                            |        350 | Need contributor | TD Hocking, F Sandri                            |                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
