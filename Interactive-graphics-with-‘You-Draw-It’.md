@@ -71,7 +71,7 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 
-| Contributor Name |                                    GitHub Repository                           | Test Results     |
+| Contributor Name |                                    GitHub Profile                              | Test Results     |
 | :---             |                                    :----:                                      |             ---: |
 | Mohit Saini      | **[Profile Link](https://github.com/msaini0r)** | **[GitHub Repository ](https://github.com/msaini0r/you-draw-it-shinny-app)** <br>   **[Deployed Link](https://msaini0r.shinyapps.io/you-draw-it-shiny-app/)**|
 | :---             |                                    :----:                                      |             ---: |
