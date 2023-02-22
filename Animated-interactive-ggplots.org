@@ -56,7 +56,12 @@ data visualization, and to more easily maintain the code.
 
 An ideal contributor project will also plan to write some tests and
 documentation (vignette, web page, [[http://kferris10.github.io/AnimintBlog/][blog]]). 
-- Currently, display of selection state can be configured via alpha_off and color_off params, but would be nice to generalize this to other params (size, fill, etc).
+- tests and bugfix for =geom_abline= which does not render correctly
+  in some situations, for example Kernal space features plot on
+  [[https://rcdata.nau.edu/genomic-ml/animint2-manual/Ch12-SVM.html][Ch12-SVM]] in Animint2 Manual.
+- Currently, display of selection state can be configured via
+  alpha_off and color_off params, but would be nice to generalize this
+  to other params (size, fill, etc).
 - Previously Faizan implemented updating of axes/legends after changing
   the currently displayed data subset. Currently the computations are
   done in the compiler but there are some limitations, so it would be
