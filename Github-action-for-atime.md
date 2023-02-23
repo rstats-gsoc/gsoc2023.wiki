@@ -65,12 +65,15 @@ of the tests below.
 
 Contributors, please do one or more of the following tests before
 contacting the mentors above.
+In addition to doing the coding, 
+make sure to describe the solution to each test in English,
+along with hyperlinks to the relevant results/actions/code files.
 
 - Easy: setup a GitHub repo with an R package, and use
   [r-lib/actions](https://github.com/r-lib/actions) to automatically
   check the package after every commit. Modify your repo's github
   action so it does something different / non-standard. (maybe print
-  out something that is not usually printed?)
+  out something that is not usually printed?) 
 - Medium: create a new github repo for your Easy action, maybe call it
   custom-check, and use that new github action on your R package
   github repo.
