@@ -18,6 +18,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Interactive graphics with ‘You Draw It’]]                                            | 175 or 350 | Need contributor | Emily Robinson, Susan VanderPlas, Heike Hofmann | JavaScript (D3)  |
 | [[ExpectedReturns Factor Creation and Feature Engineering]]                            |        350 | Need contributor | Justin Shea, Brian Peterson, Erol Biceroglu     |                  |
 | [[Github action for atime][Github action for atime]]                                                            |        350 | Need contributor | TD Hocking, F Sandri                            |                  |
+| [[Updates in CleanTS Package][Updates in CleanTS Package]]                                                            |        350 | Need contributor | ND Bokde, A Fejioo                            |                  |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
