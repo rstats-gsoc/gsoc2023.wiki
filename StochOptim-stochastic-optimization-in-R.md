@@ -153,7 +153,7 @@ Once we agree on the tests, we can provide solutions in a private file.
 
 <h3>Students, please post a link to your test results here.</h3>
 
-<p>EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
+<p>Arqam Patel, https://github.com/arqamrp, https://github.com/arqamrp/stochoptimtests.</p>
 <p>EXAMPLE STUDENT 2 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
 <p>EXAMPLE STUDENT 3 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
 
