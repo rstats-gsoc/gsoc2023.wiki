@@ -16,18 +16,19 @@ Apache arrow storage. For e.g. larger data pipelines polars brings to R:
 - [sparkR](https://spark.apache.org/docs/latest/sparkr.html): polars copied the syntax. Great for Big Data. Cumbersome to setup, especially in a CI/CD machine-learning environment. Not very efficient (computation/resource). Long boot-up times. Only reasonable fast when using large clusters for long periods. 
 
 
-(*footnote) To be fair the term 'lazy' has several meanings, here's a list in ways one may think of data.table as a 'lazy' syntax that saves allocations or computation:
+{{*footnote To be fair the term 'lazy' has several meanings, here's a list in ways one may think of data.table as a 'lazy' syntax that saves allocations or computation:
  - dt_plyr has a lazy syntax, to translate into data.table syntax. But the query engine is still the same.
  - data.table are using views to avoid copying.
  - data.table does e.g. .eachi keyword to perform a non allocated join and then an immediate aggregation after, which can be huge speed up. In that way data.table do have some special operations, that would require several operations to emulate in e.g. dplyr or base R.
- - data.table will though evaluate every expression immediately, and not like polars combine it into a logical plan of operations, which optionally can be optimized before execution.
+
+data.table will though evaluate every expression immediately, and not like polars combine it into a logical plan of operations, which optionally can be optimized before execution.}}
 
 
 ## Details of project: Bring awesome polars to R now!
-Polars has +500 'functions/methods' to implement, and new ones are added every month. Very much needed contributions are: To bind features in rust API, write the R function + docs + tests. Many tasks are not that difficult, but there is a lot of work to be done! There are also R only tasks to improve the R syntax with best practices + write vignettes and tutorials. If you are a rust and C wizz there are still interesting task on performance improvements to be sorted out.
+Polars has +800 'functions/methods' to implement, and new ones are added every week. Very much needed contributions are: To bind features in rust API, write the R function + docs + tests. Many tasks are not that difficult, but there is a lot of work to be done! There are also R only tasks to improve the R syntax with best practices + write vignettes and tutorials. If you are a rust and C wizz there are still interesting task on performance improvements to be sorted out.
 
-### +40% features translated (by November 2022) in:
-- [sorhawell minipolars R package] (https://https://github.com/sorhawell/minipolars/README.md).
+### r-polars is now hosted under the pola-rs umbrella.
+- [github.com/pola-rs/r-polars](https://github.com/pola-rs/r-polars).
 
 ### early proof of concept including the R altrep vector:
 - [yutannihilation example R package](https://github.com/yutannihilation/extendr-polars-example-R-package).
