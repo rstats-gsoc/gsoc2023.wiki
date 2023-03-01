@@ -53,7 +53,7 @@ For tabular data where computation resources are a limiting factor, polars shoul
 Contributors, please contact mentors below after completing at least one
 of the tests below.
 
-- Soren H. Welling <sorhawell@gmail.com> author of minipolars. New to R-GSOC. Independent consultant tackling data science problems with R, C++ and python. On a deep dive into rust since last year. PhD in some ML + computational chemistry.
+- Soren H. Welling <sorhawell@gmail.com> author of r-polars. New to R-GSOC. Independent consultant tackling data science problems with R, C++ and python. On a deep dive into rust since last year. PhD in some ML + computational chemistry.
   
 - Toby Hocking <toby.hocking@r-project.org> has 10+ years experience
   in R-GSOC, and can co-mentor.
@@ -72,17 +72,17 @@ you ask, the easier it will be for you to choose between the contributors
 that apply for your project!  Please modify the suggestions below to
 make them specific for your project.
 
-- Easy: Install minipolars directely from precomiled binary, see github [Readme.md](https://github.com/sorhawell/minipolars) .
+- Easy: Install r-polars directly from precompiled binary, see github [Readme.md](https://github.com/sorhawell/minipolars) .
 Write a lazy query which lazily reads two csv files + join them + filter + column 
 manipulation via expressions. Build the query with at least 15 of the already translated
 expression functions. Use apply and/or map to execute an R user function within a lazy
 polars query.
 
-- Medium: Use rustup to install rust nightly. Clone minipolars. Restore renv environment. Build/compile the
-minipolars package locally. Implement a function `Expr_sum_add2` which should behave like `Expr_sum` but also add
+- Medium: Use rustup to install rust nightly. Clone r-polars. Restore renv environment. Build/compile the
+r-polars package locally. Implement a function `Expr_sum_add2` which should behave like `Expr_sum` but also add
 `2` to the result. The add 2 implementation should be on the rust side ([see Expr::add and eager/lazy cookbooks in polars rust api docs](https://docs.rs/polars/latest/polars/)). Add documentation and show the function can be used in the package.
 
-- Hard: Make a pull request implementing `scan_ipc`([py-polars example](https://github.com/pola-rs/polars/blob/c7ccc31c5715f0bac67ca18aeb2afab9b58357bb/py-polars/polars/internals/lazyframe/frame.py#L215)) similar to `scan_csv`([minipolars example](https://github.com/sorhawell/minipolars/blob/ade8cf83d3dab3f46ced6bb9ee33bdbc631bd615/src/rust/src/rdataframe/read_csv.rs#L44). Far from all types are auto translated by [extendr](https://github.com/extendr/extendr), so you will likely have to write/use some wrapper types.
+- Hard: Make a pull request implementing `scan_ipc`([py-polars example](https://github.com/pola-rs/polars/blob/c7ccc31c5715f0bac67ca18aeb2afab9b58357bb/py-polars/polars/internals/lazyframe/frame.py#L215)) similar to `scan_csv`([r-polars example](https://github.com/sorhawell/minipolars/blob/ade8cf83d3dab3f46ced6bb9ee33bdbc631bd615/src/rust/src/rdataframe/read_csv.rs#L44). Far from all types are auto translated by [extendr](https://github.com/extendr/extendr), so you will likely have to write/use some wrapper types.
 
 ## Solutions of tests
 
