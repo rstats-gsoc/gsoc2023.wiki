@@ -154,8 +154,9 @@ Once we agree on the tests, we can provide solutions in a private file.
 <h3>Students, please post a link to your test results here.</h3>
 
 <p>Arqam Patel, <a href = "https://github.com/arqamrp">https://github.com/arqamrp </a>, <a href ="https://github.com/arqamrp/stochoptimtests"> https://github.com/arqamrp/stochoptimtests </a>.</p>
-<p>EXAMPLE STUDENT 2 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
-<p>EXAMPLE STUDENT 3 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
+<p>Essam Wisam, <a href="https://github.com/EssamWisam">GITHUB PROFILE</a>, <a href="https://rpubs.com/essamwisam/gsoc-r"> TEST RESULTS </a></p>
+<p>EXAMPLE STUDENT 3, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
+
 
 <h2>Useful links</h2>
 
