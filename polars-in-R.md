@@ -87,5 +87,9 @@ r-polars package locally. Implement a function `Expr_sum_add2` which should beha
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
+| Contributor Name | GitHub Profile | Test Results |
+|------------------|----------------|--------------|
+|    Himanshu Kumar Singh| https://github.com/xendai66 | https://github.com/xendai66/polars-in-R-solutions |
+
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
