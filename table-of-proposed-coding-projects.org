@@ -19,6 +19,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[ExpectedReturns Factor Creation and Feature Engineering]]                            |        350 | Need contributor | Justin Shea, Brian Peterson, Erol Biceroglu     |                  |
 | [[Github action for atime][Github action for atime]]                                                            |        350 | Need contributor | TD Hocking, F Sandri                            |                  |
 | [[Updates in CleanTS Package][Updates in CleanTS Package]]                                                            |        350 | Need contributor | ND Bokde, A Fejioo                            |                  |
+| [[SimTools: Output Analysis for Monte Carlo]]                                                |        350 | Need contributor | Dootika Vats, James Flegal                               | C++ via Rcpp             |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
