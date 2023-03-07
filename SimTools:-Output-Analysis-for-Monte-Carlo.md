@@ -12,21 +12,21 @@ The unique feature of [`SimTools`](https://github.com/dvats/SimTools) is that it
 
 There are five major goals that need to be completed for SimTools before its ready for a CRAN submissions:
 
-- *multiple chain compatibility*: The current base software only has single process/chain compatibility. However, many simulation users run parallel chains, and thus the infrastructure needs to allow for taking in multiple simulations as input. This will require changing the current `plot.Smcmc`, `plot.Siid`, and `acf` functions as well.
+- **multiple chain compatibility**: The current base software only has single process/chain compatibility. However, many simulation users run parallel chains, and thus the infrastructure needs to allow for taking in multiple simulations as input. This will require changing the current `plot.Smcmc`, `plot.Siid`, and `acf` functions as well.
 
-- *summary function for output*: One of the main tasks will be to create a `summary` function for both `Smcmc` and `Siid` classes. The summary functions are expected to contain mean estimates, quantiles, standard errors, effective sample sizes, and suggestions on accuracy.
+- **summary function for output**: One of the main tasks will be to create a `summary` function for both `Smcmc` and `Siid` classes. The summary functions are expected to contain mean estimates, quantiles, standard errors, effective sample sizes, and suggestions on accuracy.
 
-- *compatibility for discrete state space*: Simulations run on discrete state spaces require a different visualization for their "density" plots. The current `plot.Siid` and `plot.Smcmc` functions are unsuitable discrete data points. An alternative argument needs to be added to these, to redirect the visualizations.
+- **compatibility for discrete state space**: Simulations run on discrete state spaces require a different visualization for their "density" plots. The current `plot.Siid` and `plot.Smcmc` functions are unsuitable discrete data points. An alternative argument needs to be added to these, to redirect the visualizations.
 
-- *make efficient trace plots*: standard trace plots visa `plot.ts` can be computationally demanding for large simulations sizes. An alternative it to present a subset of the trace plot by default. 
+- **make efficient trace plots**: standard trace plots visa `plot.ts` can be computationally demanding for large simulations sizes. An alternative it to present a subset of the trace plot by default. 
 
-- *export to C++*: The main tools of variance calculation are being done in the R package `mcmcse`. Much of this package is written in `Rcpp`. In `SimTools`, there are a few functions like the density plot confidence interval calculation, that can benefit from being exported to C++ via `Rcpp`. If time allows, this will be a goal of the project as well. 
+- **export to C++**: The main tools of variance calculation are being done in the R package `mcmcse`. Much of this package is written in `Rcpp`. In `SimTools`, there are a few functions like the density plot confidence interval calculation, that can benefit from being exported to C++ via `Rcpp`. If time allows, this will be a goal of the project as well. 
 
 In addition to the above tasks, the following needs to be done throughout:
 
-- *Documentation*:  Rich documentation with proper examples, and references will be prepared by the contributor.
-- *Vignette*: A vigenette for guidance on how to use the package will be made by the mentors and the contributor collaboratively.
-- *Tests*: Given that fundamental knowledge of Statistical concepts is essential for this project, a thorough testing system will be setup for each stage of the project. 
+- **Documentation**:  Rich documentation with proper examples, and references will be prepared by the contributor.
+- **Vignette**: A vigenette for guidance on how to use the package will be made by the mentors and the contributor collaboratively.
+- **Tests**: Given that fundamental knowledge of Statistical concepts is essential for this project, a thorough testing system will be setup for each stage of the project. 
 
 
 ## Expected impact
@@ -40,7 +40,7 @@ of the tests below.
 
 - EVALUATING MENTOR: Dootika Vats <dootika@iitk.ac.in> is the
   author of R package `mcmcse` and has previously mentored two GSoC R projects.
-- James Flegal <jflegal@ucr.edu> is an expert in output analysis for MCMC.
+- James Flegal <jflegal@ucr.edu> is an expert in output analysis for MCMC and a previous GSoC mentor as well.
 
 
 ## Tests
