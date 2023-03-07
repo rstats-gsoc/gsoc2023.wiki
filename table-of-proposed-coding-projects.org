@@ -20,6 +20,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Github action for atime][Github action for atime]]                                                            |        350 | Need contributor | TD Hocking, F Sandri                            |                  |
 | [[Updates in CleanTS Package][Updates in CleanTS Package]]                                                            |        350 | Need contributor | ND Bokde, A Fejioo                            |                  |
 | [[SimTools: Output Analysis for Monte Carlo]]                                                |        350 | Need contributor | Dootika Vats, James Flegal                               | C++ via Rcpp             |
+| [[ggtwotone: two-tone lines and annotations in ggplot2]]                                                |        350 | Need contributor | Haley Jeppson, Heike Hofmann                            | R            |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
