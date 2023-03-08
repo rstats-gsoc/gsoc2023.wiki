@@ -243,4 +243,4 @@ Contributors, please post a link to your test results here.
 
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
-- Ioannis Valasakis, [GitHub](https://github.com/wizofe), [Test](https://gist.github.com/wizofe/1c8528f1c5888271f9f1801bbbbaa385)
+- Ioannis Valasakis, [GitHub](https://github.com/wizofe), [Test (Easy & Medium)](https://gist.github.com/wizofe/1c8528f1c5888271f9f1801bbbbaa385)
