@@ -199,13 +199,16 @@ Install the package [`colorspace`](https://www.jstatsoft.org/article/view/v096i0
 working with colors. The function `colorspace::contrast_ratio` provides
 an assessment of the contrast ratio between two or more colors using
 both the WCAG 2.0 standard and the newer APCA algorithm. Write a
-function that samples a set of colors,
+function that 
 
-1.  assesses their color contrast (in either WCAG or APCA) to a light
+1.  (randomly) samples a set of colors,
+2.  assesses for each element in the sample its contrast ratio (in either WCAG or APCA, make that a parameter of the function) to a light
     grey, such as “\#eeeeee”, and a dark grey, such as “\#111111”.
-2.  then visualizes a color tile labelled with the hexcode of the color
-    and the contrast ratio. The labelling should be in the color that
-    provides the greater contrast.
+3.  then visualizes a color tile and writes both the hexcode of the color and the numeric value of the contrast ratio on top of the color tile. 
+    The labeling should be in the color that provides the greater contrast. 
+
+It might be a good idea to write separate helper functions. 
+
 
 ### Medium Test:
 
@@ -231,9 +234,11 @@ does the call
      return(gList(s1, s2))
     }
 
+Make sure to include a working example showcasing your function. 
+
 ### Hard Test:
 
-Wrap the two function from the easy and the medium test into an R
+Wrap the two functions from the easy and the medium test into an R
 package. Add documentation with some examples of use cases. Make sure
 that your package passes `R CMD check`.
 
