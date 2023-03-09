@@ -62,6 +62,6 @@ GitHub Profile - https://github.com/SiddharthanilPathak
 Solutions of Tests - https://iitk-my.sharepoint.com/:u:/g/personal/siddharthp21_iitk_ac_in/EUhQwEDlPNRLj-pz9rNN_gEBnQZ7YGRCKc93mkFGRAJDFQ?e=iE1N8h  
 Password - Gsoc2023
 
-Name: Shlok Mishra
-GitHub: https://github.com/shlokmishra
-Code: https://github.com/shlokmishra/simTools-GSoC-Tasks
+* Name: Shlok Mishra
+* GitHub: https://github.com/shlokmishra
+* Code: https://github.com/shlokmishra/simTools-GSoC-Tasks
