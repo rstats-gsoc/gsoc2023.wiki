@@ -55,8 +55,11 @@ contacting the mentors above.
 
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.**
-Name - Siddharth Pathak **
-GitHub Profile - https://github.com/SiddharthanilPathak  **
+  RESULTS.  
+
+Name - Siddharth Pathak  
+
+GitHub Profile - https://github.com/SiddharthanilPathak  
+
 Solutions of Tests - https://iitk-my.sharepoint.com/:u:/g/personal/siddharthp21_iitk_ac_in/EUhQwEDlPNRLj-pz9rNN_gEBbIotoR1qyFEl0hRMPfbLOQ?e=W9HBIB
 
