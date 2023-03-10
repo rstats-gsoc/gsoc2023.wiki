@@ -27,6 +27,7 @@ This project will introduce a new calendar system that can have huge potential t
 EVALUATING MENTOR: **Neeraj Dhanraj Bokde**, Assistant Professor, Center for Quantitative Genetics and Genomics, Aarhus University, Denmark. [neerajdhanraj@gmail.com](neerajdhanraj@gmail.com). 
 Neeraj is Ph.D. in Data Science and contributed several R packages related to time series analysis, testbenches, and domain-specific ones. Neeraj has been a GSOC mentor since 2020. [https://www.neerajbokde.in/](https://www.neerajbokde.in/)
 
+**Prajwal Patil** is graduating in Computer Science Engineering. He was GSoC contributor in 2022 and contributed to VedicDateTime package in CRAN. [prajwalpatilcodes@gmail.com](prajwalpatilcodes@gmail.com)
 
 ## Tests
 
