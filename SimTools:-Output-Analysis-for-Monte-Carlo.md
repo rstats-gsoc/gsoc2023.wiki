@@ -64,3 +64,5 @@ Solutions of Tests - https://github.com/SiddharthanilPathak/GSoC-2023-Primary-Ta
 * Name: Shlok Mishra
 * GitHub: https://github.com/shlokmishra
 * Code: https://github.com/shlokmishra/simTools-GSoC-Tasks
+
+- Swapnil Sharma, https://github.com/swampi-i10, https://github.com/swampi-i10/GSoC-SimtoolsTest
