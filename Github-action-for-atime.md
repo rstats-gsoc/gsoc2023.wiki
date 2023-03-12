@@ -85,5 +85,5 @@ along with hyperlinks to the relevant results/actions/code files.
 
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
-- Siyao (Jane) He, [Github Profile](https://github.com/SiyaoIsHiding), [The repo of the Github Action](https://github.com/SiyaoIsHiding/R_GA_GSOC), [The repo using the Github Action](https://github.com/SiyaoIsHiding/quantmod_gsoc)
+- Siyao (Jane) He, [SiyaoIsHiding](https://github.com/SiyaoIsHiding), [The repo of the Github Action](https://github.com/SiyaoIsHiding/R_GA_GSOC), [The repo using the Github Action](https://github.com/SiyaoIsHiding/quantmod_gsoc)
 
