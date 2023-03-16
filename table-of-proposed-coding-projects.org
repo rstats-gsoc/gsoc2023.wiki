@@ -23,6 +23,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[ggtwotone: two-tone lines and annotations in ggplot2]]                                                |        350 | Need contributor | Haley Jeppson, Heike Hofmann                            | R            |
 | [[Track R Translation Status][Track R Translation Status]]                                                            |        175 | Need contributor | Ben Ubah, Michael Chirico                            |                  |
 | [[Converting R Journal latex documents to Rmarkdown with texor]]                                                            |        350 | Have contributor | Dianne Cook,                             | R, latex                 |
+| [[Containerized Development Environments for R]]                                                            |        350 | Need contributor | Heather Turner, James Tripp                             | bash                 |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
