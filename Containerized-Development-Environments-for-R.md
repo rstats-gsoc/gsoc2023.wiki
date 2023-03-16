@@ -56,3 +56,5 @@ Contributors, please do one or more of the following tests before contacting the
 ## Solutions of tests
 ​
 Contributors, please post a link to your test results here. - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
+
+Atharva Shirdhankar | [Github Profile](https://github.com/StarTrooper08) | [Easy Task Result](https://github.com/StarTrooper08/r-dev-environment/tree/main/test/Easy)
