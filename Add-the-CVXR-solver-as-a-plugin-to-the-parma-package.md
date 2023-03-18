@@ -26,7 +26,7 @@ The parma package solves a fixed set of problems (including minimum risk, optima
 
 The primary deliverable is to translate the currently implemented parma objective functions and constraints into compatible problems which can be solved by CVXR. This will then be incorporated into the package with the help of the parma package author and maintainer.
 
-The second deliverable is to implement the expected quadratic shortfall (EQS) problem using CVXR, and then evaluate the relative performance of minimum variance (minVar), minimum expected shortfall (minES), and minimum expected quadratic shortfall (minEQS) portfolios, using the monthly, weekly and daily CRSP stocks data that is available in the PCRA package on CRAN.
+The second deliverable is to implement the expected quadratic shortfall (EQS) problem using CVXR, and then evaluate the relative performance of minimum variance (minVar), minimum expected shortfall (minES), and minimum expected quadratic shortfall (minEQS) portfolios, using the monthly, weekly and daily CRSP stocks data that is available in the [PCRA](https://cran.r-project.org/web/packages/PCRA/index.html) package on CRAN.
 
 # Expected Impact
 
