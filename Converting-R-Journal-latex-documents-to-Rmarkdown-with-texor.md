@@ -23,9 +23,7 @@ This work will be generally useful, by making older articles of the R Journal mo
 
 - EVALUATING MENTOR: Dianne Cook <dicook@monash.edu> is the
   author and maintainer of multiple R packages.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+- Other Dev <[mitch.ohara-wild@monash.edu](mailto:mitch.ohara-wild@monash.edu)> is an author of many R packages, and developer of the rjtools package.
 
 
 ## Tests
