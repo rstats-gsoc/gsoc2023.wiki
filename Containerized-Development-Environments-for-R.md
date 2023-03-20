@@ -57,4 +57,4 @@ Contributors, please do one or more of the following tests before contacting the
 ​
 Contributors, please post a link to your test results here. - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.
 
-Atharva Shirdhankar | [Github Profile](https://github.com/StarTrooper08) | [Easy Test Result](https://github.com/StarTrooper08/r-dev-environment/tree/main/test/Easy) | [Hard Test 1 Result](https://github.com/StarTrooper08/r-dev-environment/tree/main/test/Hard_1)
+Atharva Shirdhankar | [Github Profile](https://github.com/StarTrooper08) | [Easy Test Result](https://github.com/StarTrooper08/r-dev-environment/tree/main/test/Easy) | [Medium Test 1 Result](https://github.com/StarTrooper08/r-dev-environment/tree/main/test/Medium_1) | [Hard Test 1 Result](https://github.com/StarTrooper08/r-dev-environment/tree/main/test/Hard_1)
