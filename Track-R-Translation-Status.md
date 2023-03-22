@@ -16,6 +16,13 @@ Two inspirational pieces (see links below) to help motivate what we have in mind
 
 The input data are the .po and .pot files for the development version of the R language (maintained on SVN; GitHub mirror [here](https://github.com/r-devel/r-svn), e.g. here are the [Italian translations of the `tools` package](https://github.com/r-devel/r-svn/blob/master/src/library/tools/po/it.po)). These file types are associated with the [`gettext`](https://www.gnu.org/software/gettext/) program. The [`potools`](https://github.com/MichaelChirico/potools) package is available to help work with these files from R.
 
+Translations are also coming in via Weblate (a web interface that simplifies the translation process). In this regard, the proposed dashboard is expected to report:
+
+*     A summary of contributions to a specific version of R for a given individual or set of individuals (e.g. people that attended a hackathon)
+*     A summary of translations in the pipeline, i.e. on weblate but not committed to R sources yet
+*     Weblate leaderboards over different time scales? E.g. last quarter motivates current contributors, while all-time credits all contributors.
+
+
 ## Skills
 
 R, JavaScript
