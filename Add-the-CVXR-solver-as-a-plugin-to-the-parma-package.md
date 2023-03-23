@@ -71,6 +71,9 @@ solution <- parmasolve(spec, type = "LP")
 ```
 
 # Solutions for Tests
+| Contributor Name | GitHub Profile | Test Results |
+|------------------|----------------|--------------|
+|Arepalli Yashwanth Reddy | https://github.com/bugslayer-332 |https://github.com/bugslayer-332/testSolutions |
 
 Contributors, please post a link to your test results here:
 
