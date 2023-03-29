@@ -24,7 +24,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Track R Translation Status][Track R Translation Status]]                                                            |        350 | Need contributor | Ben Ubah, Michael Chirico                            |                  |
 | [[Converting R Journal latex documents to Rmarkdown with texor]]                                                            |        350 | Have contributor | Dianne Cook, Mitch O'Hara-Wild                       | R, latex, pandoc, lua filters                 |
 | [[Containerized Development Environments for R]]                                                            |        175 or 350 | Need contributor | Heather Turner, James Tripp                             | bash                 |
-| [[Add-the-CVXR-solver-as-a-plugin-to-the-parma-package][Add CVXR to parma]] | 350 | Need contributor | Alexios Galanos, Doug Martin, Steve Murray | R |
+| [[Translate-the-parma-package-portfolio-objectives-and-constraints-to-CVXR-compatible-code-to-be-used-in-a-new-tsport-package][Translate parma package problems to CVXR]] | 350 | Need contributor | Alexios Galanos, Doug Martin, Steve Murray | R |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
