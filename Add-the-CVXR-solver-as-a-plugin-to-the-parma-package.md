@@ -1,13 +1,13 @@
 # Background
 
-The [parma](https://cran.r-project.org/web/packages/parma/index.html) package solves a set of portfolio optimization problems using LP, QP, SOCP and NLP based approaches, with the latter using analytic derivatives for objectives and Jacobians for constraints. Some non-smooth problems are approximated with smooth counterparts to avoid discontinuities, but almost all problems are convex. Uniquely at its release time, the package offered fractional programming solutions for directly solving the reward-risk ratio as described in Charnes and Cooper (1973) and summarized in Stoyanov et al. (2007), as well as benchmark relative optimization.
+The [parma](https://cran.r-project.org/web/packages/parma/index.html) package solves a set of portfolio optimization problems using LP, QP, SOCP and NLP based approaches, with the latter using analytic derivatives for objectives and Jacobians for constraints. Some non-smooth problems are approximated with smooth counterparts to avoid discontinuities, but almost all problems are convex. Uniquely at its release time, the package offered fractional programming solutions for directly solving the reward-risk ratio as described in Charnes and Cooper (1973) and summarized in Stoyanov et al. (2007), as well as benchmark relative optimization. The set of portfolio optimization problems in parma are all mathematically described in the June 13, 2022 [parma vignette](https://cran.r-project.org/web/packages/parma/parma.pdf), available on CRAN.
 
-The **primary** goal of this project is to incorporate the [CVXR](https://cvxr.rbind.io/) functionality into the [parma](https://cran.r-project.org/web/packages/parma/index.html) package and translate the currently implemented portfolio objective functions and constrains into CVXR-compatible problems. CVXR is an R package that provides an object-oriented modeling language for convex optimization, which interfaces to a wide variety of commercial and open-source solvers. See the table of Supported Solvers at [CVXR](https://cvxr.rbind.io/). The underlying CVX modeling system is described [here](https://www.cse.iitb.ac.in/~cs709/notes/code/cvx/doc/intro.html).
+The primary goal of this project is to incorporate the [CVXR](https://cvxr.rbind.io/) functionality into a new tsport package in the existing [tsmodels](https://tsmodels.github.io/) family of packages. 
+The first step of the project is to implement all of the optimization problems currently in parma in the CVXR optimization modeling language, i.e., convert the currently implemented portfolio objective functions and constraints into CVXR-compatible problems.  Then implement these in the tsport package.  CVXR is an R package that provides an object-oriented modeling language for convex optimization, which interfaces to a wide variety of commercial and open-source solvers.  See the table of Supported Solvers at [CVXR](https://cvxr.rbind.io/).  The underlying CVX modeling system is described (here)[https://www.cse.iitb.ac.in/~cs709/notes/code/cvx/doc/intro.html].
 
-A **secondary** goal is to extend the objective functions to include the expected quadratic shortfall (EQS), known as the second moment coherent risk measure (SMCR) in Krokhmal (2007), to be directly estimated using CVXR.
+An additional goal is to extend the list of objective functions in parma to include the expected quadratic shortfall (EQS), known as the second moment coherent risk measure (SMCR) in Krokhmal (2007), to be directly estimated using CVXR, and included in tsport.
 
-A **third** goal, if time and feasibility permits, is to include reward-EQS risk optimization in the set of fractional programming solutions in parma.
-
+A third goal, if time and feasibility, permits is to include reward-EQS risk optimization in the set of fractional programming solutions in tsport.
 
 ## References
 
@@ -15,22 +15,22 @@ _Krokhmal, P. "Higher moment coherent risk measures." _Quantitative Finance_ 7.4
 
 _Charnes, A., and W. W. Cooper. "An explicit general solution in linear fractional programming." _Naval Research Logistics Quarterly_ 20.3 (1973): 449-467._
 
-
 _Stoyanov, Stoyan V., Svetlozar T. Rachev, and Frank J. Fabozzi. "Optimal financial portfolios." _Applied Mathematical Finance_ 14.5 (2007): 401-436._
 
 # Related Work
 
-The parma package solves a fixed set of problems (including minimum risk, optimal risk-reward, and benchmark relative optimization) given a fixed subset of constraints (e.g., box, budget, turnover etc.), but with hardcoded analytical derivatives for NLP. On the other hand, the [PortfolioAnalytics](https://cran.r-project.org/web/packages/PortfolioAnalytics/index.html) (PA) package solves a more open set of problems using ROI, CVXR and DEoptim. The parma and PA packages also differ in their interfaces with PortfolioAnalytics aiming for optimal flexibility using a multi-stage recipe type system for building a problem, while parma uses a single stage recipe. There are tradeoffs to both approaches, and the anticipated side result of this parma project will set the stage to analyze these trade-offs later.
+The parma package solves a fixed set of problems (including minimum risk, optimal risk-reward, and benchmark relative optimization) given a fixed subset of constraints (e.g., box, budget, turnover etc.), but with hardcoded analytical derivatives for NLP. On the other hand, the [PortfolioAnalytics](https://cran.r-project.org/web/packages/PortfolioAnalytics/index.html) (PA) package solves a more open set of problems using ROI, CVXR and DEoptim. The parma and PA packages also differ in their interfaces with PortfolioAnalytics aiming for optimal flexibility using a multi-stage recipe type system for building a problem, while parma uses a single stage recipe. There are tradeoffs to both approaches, and the anticipated side result of this tsport project will set the stage to analyze these trade-offs later.
 
 # Details of Coding Project
 
-The primary deliverable is to translate the currently implemented parma objective functions and constraints into compatible problems which can be solved by CVXR. This will then be incorporated into the package with the help of the parma package author and maintainer.
+The first deliverable is to translate the currently implemented parma objective functions and constraints into compatible problems which can be solved by CVXR. This will then be incorporated into the tsport package with the help of the tsmodels package author and maintainer.
 
-The second deliverable is to implement the expected quadratic shortfall (EQS) problem using CVXR, and then evaluate the relative performance of minimum variance (minVar), minimum expected shortfall (minES), and minimum expected quadratic shortfall (minEQS) portfolios, using the monthly, weekly and daily CRSP stocks data that is available in the [PCRA](https://cran.r-project.org/web/packages/PCRA/index.html) package on CRAN.
+The second deliverable is to implement the expected quadratic shortfall (EQS) problem using CVXR, and then evaluate the relative performance of minimum variance (minVar), minimum expected shortfall (minES), and minimum expected quadratic shortfall (minEQS) portfolios, using the monthly, weekly and daily CRSP stocks data that is available in the PCRA package on CRAN.   
+
 
 # Expected Impact
 
-Incorporating CVXR into parma will enable faster implementation of new portfolio optimization capabilities (since there will be no need to hardcode the analytic derivatives for each problem), a more robust and unified solution interface (CVXR problem formulation) and eventually the ability to make the interface more flexible (from the current single stage step recipe approach).
+Incorporating CVXR into tsport will enable faster implementation of new portfolio optimization capabilities (since there will be no need to hardcode the analytic derivatives for each problem), a more robust and unified solution interface (CVXR problem formulation) and eventually the ability to make the interface more flexible (from the current single stage step recipe approach).
 
 # Mentors
 
