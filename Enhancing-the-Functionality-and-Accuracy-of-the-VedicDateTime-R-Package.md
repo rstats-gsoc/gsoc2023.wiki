@@ -50,4 +50,4 @@ Contributors, please post a link to your test results here.
 
 | Contributor Name | GitHub Profile | Test Results |
 |------------------|----------------|--------------|
-|  Anant Chaudhary   |https://github.com/anant-strong  |  https://anant-strong.github.io/VedicTests/|
+|  Anant Chaudhary   |https://github.com/anant-strong  |  https://github.com/anant-strong/VedicTests|
