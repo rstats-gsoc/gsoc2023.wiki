@@ -57,3 +57,5 @@ Contributors, please post a link to your test results here.
 
 - Youcef Amine MECHKAK, [medium test](https://github.com/youcefMchkk/medium_test_Translation_Status), [hard test](https://github.com/youcefMchkk/hard_test_Translation_Status) 
 - [Shrish Shete](https://github.com/shrish-shete20),[TESTS RESULT](https://github.com/shrish-shete20/GSOC/tree/main)
+- [Sarah Lauser](https://github.com/saritonin) · flexdashboard [code](https://github.com/saritonin/r-track-translation-status/blob/main/flexdashboardExample.Rmd) and [live-ish on shinyapps.io](https://saritonin.shinyapps.io/r-track-translation-status/) 
+<br />p.s. if someone knows why it only works the first time you access it and then has blank output for a while, I'd be grateful for your help!
