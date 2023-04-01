@@ -60,4 +60,5 @@ Contributors, please post a link to your test results here.
 
 | Contributor Name | GitHub Profile | Test Results |
 |------------------|----------------|--------------|
-|  Oliver Vu   | [Githut Profile](https://github.com/olivervu25) | [Test Results](https://github.com/olivervu25/DigitalTwins_Solutions) |
+|  Oliver Vu      | [Githut Profile](https://github.com/olivervu25)     | [Test Results](https://github.com/olivervu25/DigitalTwins_Solutions)  |
+|  Sameer Thakare | [Githut Profile](https://github.com/sameerthakare6) | [Test Results](https://github.com/sameerthakare6/Shiny-Twin-Platform) |
