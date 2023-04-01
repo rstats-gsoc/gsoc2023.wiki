@@ -46,7 +46,7 @@ contacting the mentors above.
 
 Students, please do one or more of the following tests before contacting the mentors above.
 
-- Easy: Download the [leaflet](https://cran.r-project.org/package=leaflet) package and demonstrate it with a naturally occurring time series. Document it with RMarkdown.
+- Easy: Download the [leaflet](https://cran.r-project.org/package=leaflet) package and demonstrate it. Document it with RMarkdown.
 
 - Medium: Suggest possible updates or a new feature you would like to include in the next version of the [leaflet](https://cran.r-project.org/package=leaflet) package.
 
