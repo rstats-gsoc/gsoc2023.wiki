@@ -100,6 +100,8 @@ Firstly, please reach out to mentors directly with questions. We would love to c
 Next, please do one or more of the following tests before contacting the mentors above. We encourage work on Linux Debian-based 
 distributions.
 
+0. **Pre-req:** Please show show us a Github link, .R, .Rmd, or similar files which demonstrate an R project you've completed.
+
 1. **Easy:** Begin by downloading and building the `ExpectedReturns` and 
 `FactorAnalytics` packages locally. List any build errors or issues you encounter on install, and see if you can work through those and get the package to build.
 
@@ -115,6 +117,8 @@ Message the authors privately with issues you would open (don't post this in pub
 3. **Harder:** Reflect on the steps above. How do you interpret the statistical estimates of the vignettes that are working for you?
 In addition, was there any repetitious code in the vignette that may be written as a function for future use? If so please include it as an 
 example.
+
+
 
 
 ## Solutions of tests
