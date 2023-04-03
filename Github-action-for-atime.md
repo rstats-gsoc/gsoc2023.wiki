@@ -14,7 +14,8 @@ code from one package.
 ## Related work
 
 Related work in R is limited to non-asymptotic testing
-* [Rperform](https://github.com/EngineerDanny/rperform) supports some
+* [Rperform](https://github.com/EngineerDanny/rperform) and 
+  [touchstone](https://github.com/lorenzwalthert/touchstone) support some
   similar features, but more focus on metrics for a single data size
   (not asymptotic/variable data size).
 * microbenchmark/bench packages are useful for measuring and comparing
