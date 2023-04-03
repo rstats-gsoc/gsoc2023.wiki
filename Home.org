@@ -24,6 +24,7 @@ Selected events from the [[https://developers.google.com/open-source/gsoc/timeli
 | When         | What                                                |
 |--------------+-----------------------------------------------------|
 | Feb 7        | Org app deadline                                    |
+| Mar 1        | Begin telling potential students about GSOC         |
 | Apr 4        | Contributor application deadline                    |
 | Apr 27       | Proposal Rankings due                               |
 | May 4-28     | Bonding period                                      |
