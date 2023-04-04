@@ -53,3 +53,4 @@ Contributors, please post a link to your test results here.
 |Avinab Neogy|https://github.com/avinabneogy23|https://github.com/avinabneogy23/GSOC-23vdt |
 |Alesia Tratsiakova|https://github.com/AlesiaT|Easy - https://github.com/AlesiaT/R_examples ; Hard - https://github.com/sineadquig/IrwinHallFunctions Disclaimer! This code was created as a group project for my university. I am an author of all R functions in this package, but the vignette and tests were created by other two students. |
 |Sourabh Tiwari|https://github.com/Sourabh-tiwari22| https://github.com/Sourabh-tiwari22/GSoC_2023_Tests |
+|Simran Chaudhary|https://github.com/67simran| https://github.com/67simran/GSOC-2023-R
