@@ -50,6 +50,11 @@ autonomous contributors who does not need much more guidance than the
 weekly skype call, and a mentor with more time may be willing to
 accept a less autonomous contributor.
 
+** Is there a max number of projects per mentor?
+
+There is no hard max, but mentoring is a serious time committment, so it is suggested that each mentor commit to a small number of projects (preferably 1 or 2, max 3). Because mentor time committment is correlated with project success, we would rather rank/fund a smaller number of projects all of which succeed, than a larger number of projects, some of which fail. (Failures are viewed unfavorably by google)
+Google's guideline has always been that one mentor should only have one primary project, given the time required to produce good output. R project has typically restricted newer mentors and mentor teams to one or two projects until we have an understanding of the quality of projects and mentorship that they create.
+
 ** How many contributors should a mentor expect to apply to each project idea? 
 
 It depends on the project idea. Some project ideas attract several applications, while others never got any applicants. In that case, if you re-post the same project idea for the next year GSOC, you may get some applicants (there is some randomness each year in how many students are attracted to a given project).
