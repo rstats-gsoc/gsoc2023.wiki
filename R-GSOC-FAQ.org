@@ -1,21 +1,20 @@
-** What is new since 2023?
+** What is new since 2022?
 
 - Students are now called contributors.
 - No proof of college enrollment required. https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation
-- Two project sizes, 175 and 350 hours over 12 weeks. (previous year
+- Two project sizes, 175/Medium and 350/Large hours over 12 weeks. (previous year
   was 10 weeks, or about 350-400 hours total if student works 35-40
   hours per week)
-- Extended timeline coding period starts June 13 and ends Nov 21 rather than Sept 12.
 
 ** What contact info should mentors provide?
 
 Mentors should ideally provide an email and github ID so contributors can easily get in touch. Mentors may be provide other contact info (linkedin etc) but that is not a substitute for email/github which are the most important.
 
-** I am a university professor, can I mentor one of my contributors?
+** I am a university professor, can I mentor one of my students?
 
 First of all, it is not OK to favor contributors from the same institution (all contributor applications for a project must be considered). The official GSOC rules state: "UNIVERSITIES: If you are a university, we expect you to select contributors outside of your program. Selecting contributors from your university is okay (1 contributor tops) but if you accept more than 1 contributor from your university you likely won't be accepted into GSoC again. You should be bringing new contributors into your project." Therefore, for R project to be accepted as an organization in future editions of GSOC, accepting contributors from the same institution as their mentor needs to be an exception (not the rule).
 
-However in the past we have accepted contributors from the same institution as their mentor, as long as there is another co-mentor from another institution --- the idea is to encourage contributors to join the wider R package development community, and to make sure the project is beneficial to the wider useR community. Please keep in mind that the point of GSOC is to bring new contributors into the free/open-source software development, and not to finance the summer research projects of university contributors.
+However in the past we have accepted contributors from the same institution as their mentor, as long as there is another co-mentor from another institution --- the idea is to encourage contributors to join the wider R package development community, and to make sure the project is beneficial to the wider useR community. Please keep in mind that the point of GSOC is to bring new contributors into the free/open-source software development, and not to finance the summer research projects of university students.
 
 ** Who can be a mentor?
 
@@ -42,7 +41,8 @@ and will submit to Google.
 
 You will need to allocate at least 1 hour a week for a skype call +
 the amount of time it takes to respond to contributors questions via
-email. For the contributor to be successful he/she will need you to be
+email/github issues. 
+For the contributor to be successful he/she will need you to be
 responsive to his/her questions. As a mentor it is your responsibility
 to only accept contributors that you will be able to adequately mentor. So
 a mentor who does not have much time must only accept a very
@@ -52,10 +52,7 @@ accept a less autonomous contributor.
 
 ** How many contributors should a mentor expect to apply to each project idea? 
 
-It depends on the project idea. For my Animint project I had an
-application from Carson Sievert, who was clearly an ideal contributor, so
-I had to turn down a couple of other applicants. However some other
-projects never got any contributors who applied.
+It depends on the project idea. Some project ideas attract several applications, while others never got any applicants. In that case, if you re-post the same project idea for the next year GSOC, you may get some applicants (there is some randomness each year in how many students are attracted to a given project).
 
 ** What skill levels can you expect from contributors? 
 
